@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-Before software can be reusable it first has to be usable.
+First, solve the problem. Then, write the code.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-01 15:31:52 UTC
+Updated on: 2026-12-02 21:07:43 UTC
 <!--/LAST_UPDATED-->
 
 ---
