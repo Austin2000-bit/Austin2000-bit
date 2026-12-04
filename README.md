@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-First, solve the problem. Then, write the code.
+Strive for clarity, not cleverness.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-02 21:07:43 UTC
+Updated on: 2026-12-04 00:45:18 UTC
 <!--/LAST_UPDATED-->
 
 ---
