@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-Programs must be written for people to read, and only incidentally for machines to execute.
+Strive for clarity, not cleverness.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-06 06:58:02 UTC
+Updated on: 2026-12-07 07:33:29 UTC
 <!--/LAST_UPDATED-->
 
 ---
