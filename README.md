@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-Talk is cheap. Show me the code.
+First, solve the problem. Then, write the code.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-11 14:38:11 UTC
+Updated on: 2026-12-12 14:27:25 UTC
 <!--/LAST_UPDATED-->
 
 ---
