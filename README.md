@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
+Before software can be reusable it first has to be usable.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-13 12:55:59 UTC
+Updated on: 2026-12-14 13:34:05 UTC
 <!--/LAST_UPDATED-->
 
 ---
