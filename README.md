@@ -21,11 +21,11 @@
 
 ### ✍️ Daily Dev Quote
 <!--DAILY_QUOTE-->
-Talk is cheap. Show me the code.
+Strive for clarity, not cleverness.
 <!--/DAILY_QUOTE-->
 
 <!--LAST_UPDATED-->
-Updated on: 2026-12-28 05:46:48 UTC
+Updated on: 2026-12-29 06:46:36 UTC
 <!--/LAST_UPDATED-->
 
 ---
